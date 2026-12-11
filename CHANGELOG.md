@@ -13,6 +13,30 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
   tabela completa de resultados e passo a passo de como rodar o código.
 - `sentimento_copom_resultados.png`: figura com β̂ (IC 95%), R² e RMSE *walk-forward*.
 - `requirements.txt` e `.env.example` na raiz (já citados no REPRODUCAO.md).
+- **Régua única do Monitor do Tom** (`src/scoring/regua3d.py`, dez/2026): a mesma do
+  `taylor-sentimento` (scripts 09-12): seções A+B INTEIRAS (sem o corte de 4.500
+  caracteres, que truncava 38 das 51 atas), divididas em parágrafos P01…, e três notas
+  de -3 a +3 (tom retrospectivo, orientação prospectiva, balanço de riscos), com
+  confiança e evidências. Caches novos: `atas_integral_cache.json` e
+  `scores_3d_cache.json` (cada nota grava `modelo`, `modelo_chamado`, `regua`,
+  `pontuado_em` e `origem`). Importadas as 144 notas já pagas no taylor-sentimento
+  (reuniões 232-279).
+- **Índice público** (`src/publica/indice_publico.py`): monta o JSON (índice principal =
+  balanço de riscos, média dos modelos válidos, z-score) e publica em
+  `gs://am-social-assets/copom/tom/indice.json` com trava por número de reunião
+  (nada some; nota publicada não muda; só sobe com reunião nova; `--forcar` libera as
+  duas últimas). Por padrão só grava `indice_publico.json` local.
+- `src/tests/test_regua3d.py`: 11 testes offline da régua e da trava.
+
+### Changed
+- **Versões fixas dos LLMs** (`regua3d.MODELOS_FIXOS` e `config.MODELOS`):
+  `gemini-3.5-flash-lite`, `claude-haiku-4-5-20251001`, `gpt-4.1-mini-2025-04-14`. Nota
+  feita por outro id não entra no índice; antes de pontuar, o id é conferido na API de
+  cada provedor (falha fechada). As notas do Gemini importadas (apelido "latest") ficam
+  fora até serem refeitas. A série legada segue rotulada com os apelidos com que foi
+  escorada (`config.MODELOS_LEGADO`).
+- `atualizar_indice.py`: a régua única é o padrão; a escoragem antiga do paper só roda
+  com `--legado`. Novas opções: `--publicar`, `--forcar`, `--importar-taylor`.
 
 ## [v1.1] — 2026-10-21
 

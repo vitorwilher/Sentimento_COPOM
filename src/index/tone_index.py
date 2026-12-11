@@ -25,7 +25,7 @@ def scores_por_reuniao(nro: int) -> ScoreReuniao | None:
         score = por_provedor.get(prov, {}).get(nro)
         if score is None:
             continue
-        linhas.append(ScoreProvedor(provedor=prov, modelo=config.MODELOS[prov], score=score))
+        linhas.append(ScoreProvedor(provedor=prov, modelo=config.MODELOS_LEGADO[prov], score=score))
     if not linhas:
         return None
     return ScoreReuniao(

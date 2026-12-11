@@ -49,7 +49,7 @@ def modelos() -> list[ModeloInfo]:
     return [
         ModeloInfo(
             provedor=prov,
-            modelo=config.MODELOS[prov],
+            modelo=config.MODELOS_LEGADO[prov],
             reunioes_escoradas=len(scores.get(prov, {})),
         )
         for prov in config.PROVEDORES

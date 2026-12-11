@@ -57,7 +57,7 @@ def calibrar_modelo(provedor: str) -> dict | None:
     if not scores:
         return None
     x, y = _pares_score_selic(scores)
-    return {"provedor": provedor, "modelo": config.MODELOS[provedor], **_ols(x, y)}
+    return {"provedor": provedor, "modelo": config.MODELOS_LEGADO[provedor], **_ols(x, y)}
 
 
 def calibrar_ensemble() -> dict:

@@ -35,7 +35,16 @@ SCORE_MAX = +3.0
 SGS_SELIC_META = 432
 
 # Metadados dos modelos, para o endpoint /modelos e para a observability.
+# Versões FIXAS (dez/2026): a fonte é src/scoring/regua3d.py::MODELOS_FIXOS.
+# Apelido "latest" troca de versão sozinho e muda a série sem a ata mudar.
 MODELOS = {
+    "gemini": "gemini-3.5-flash-lite",
+    "claude": "claude-haiku-4-5-20251001",
+    "openai": "gpt-4.1-mini-2025-04-14",
+}
+
+# Apelidos com que a série LEGADA (scores_*_cache.csv, paper v1.1) foi escorada.
+MODELOS_LEGADO = {
     "gemini": "gemini-flash-lite-latest",
     "claude": "claude-haiku-4-5",
     "openai": "gpt-4.1-mini",

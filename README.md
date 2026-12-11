@@ -206,9 +206,18 @@ O repositório já traz os caches das 50 atas (`atas_cache.json`, `selic_cache.j
 **Atualizar o índice quando sair uma ata nova.** O script consulta o BCB, baixa só as atas que ainda não estão no cache e as escora nos três modelos.
 
 ```bash
-python atualizar_indice.py            # coleta + escoragem nos três LLMs (< US$ 0,01 por ata)
-python atualizar_indice.py --sem-llm  # só atualiza atas e Selic, sem chamar LLM
+python atualizar_indice.py              # coleta + régua única (3 dimensões, ata inteira) + índice local
+python atualizar_indice.py --sem-llm    # só atualiza atas e Selic e monta o índice, sem chamar LLM
+python atualizar_indice.py --publicar   # idem e sobe am-social-assets/copom/tom/indice.json, se a trava liberar
+python atualizar_indice.py --legado     # também escora a régua antiga deste paper (nota única, texto cortado)
 ```
+
+**Monitor do Tom (dez/2026).** O índice que vai a público usa a régua do
+`taylor-sentimento`: seções A+B inteiras (sem o corte de 4.500 caracteres) e três notas
+(tom retrospectivo, orientação prospectiva e balanço de riscos), com os modelos em
+versão fixa. O índice principal é o balanço de riscos, a única dimensão com poder
+preditivo medido. Detalhes em `src/scoring/regua3d.py` e `src/publica/indice_publico.py`.
+Os números deste paper continuam vindo da série legada.
 
 **Reprocessar tudo do zero.** Útil ao mudar o *prompt* ou trocar de modelo. Apagar os arquivos de *scores* força uma nova escoragem das 50 atas, a um custo abaixo de US$ 0,40 (seção 2.3).
 

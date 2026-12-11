@@ -8,6 +8,7 @@ pydantic>=2.13
 requests>=2.34
 beautifulsoup4>=4.15
 python-dotenv>=1.2
+google-cloud-storage>=2.18   # publica o índice no bucket am-social-assets
 numpy>=2.5
 pandas>=3.0
 scikit-learn>=1.9

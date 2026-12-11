@@ -103,7 +103,7 @@ def avaliar_todos() -> list[MetricasModelo]:
         x, y = _pares(scores)
         r2, rmse, sp = _avaliar(x, y)
         resultados.append(MetricasModelo(
-            provedor=prov, modelo=config.MODELOS[prov],
+            provedor=prov, modelo=config.MODELOS_LEGADO[prov],
             n=len(x), r2=r2, rmse=rmse, spearman=sp,
         ))
 

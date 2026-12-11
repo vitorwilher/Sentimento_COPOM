@@ -43,6 +43,10 @@ archive/
 # Logs
 *.log
 
+# Índice público gerado localmente a cada execução (a versão oficial fica no bucket
+# am-social-assets/copom/tom/indice.json)
+indice_publico.json
+
 # RStudio (caso .Rhistory seja gerado por render no RStudio)
 .Rhistory
 .RData

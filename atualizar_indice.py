@@ -1,24 +1,36 @@
 """
-Atualização incremental do Índice de Tom — atas novas do Copom (pós-release v1.0).
+Atualização incremental do Monitor do Tom do Copom (régua única, v2).
 
-Replica EXATAMENTE o pipeline do sentimento_copom_IA_base.qmd (mesmo prompt,
-mesmos modelos, temperature=0, saída estruturada Pydantic via LangChain), mas em
-forma de script para escoragem incremental sem re-renderizar o paper:
+Desde dez/2026 a régua do Monitor é a do taylor-sentimento: ata A+B INTEIRA
+(sem o corte de 4.500 caracteres), 3 dimensões (tom retrospectivo, orientação
+prospectiva, balanço de riscos), modelos com versão FIXA. Ver
+src/scoring/regua3d.py e src/publica/indice_publico.py.
 
   1. Descobre na API do BCB as atas publicadas após a última do cache local.
-  2. Atualiza atas_cache.json (texto A+B) e selic_cache.json (SGS 432).
-  3. Escora as atas novas nos três provedores e faz append nos
-     scores_{gemini,claude,openai}_cache.csv.
+  2. Atualiza atas_cache.json (texto legado, cortado), atas_integral_cache.json
+     (A+B integral) e selic_cache.json (SGS 432).
+  3. Pontua na régua única as reuniões sem nota do modelo fixo de cada
+     provedor (scores_3d_cache.json).
+  4. Monta o índice público (indice_publico.json) e confere a trava contra o
+     JSON já publicado em am-social-assets/copom/tom/indice.json. Só sobe ao
+     bucket com --publicar.
 
-Chaves: lidas do ambiente ou de um .env nesta pasta (GOOGLE_API_KEY,
-ANTHROPIC_API_KEY, OPENAI_API_KEY). Sem chaves, roda só as etapas 1–2
-(use --sem-llm para suprimir o aviso).
+A escoragem LEGADA do paper v1.1 (nota única, texto cortado,
+scores_{gemini,claude,openai}_cache.csv) só roda com --legado.
+
+Chaves: ambiente ou .env nesta pasta (GOOGLE_API_KEY, ANTHROPIC_API_KEY,
+OPENAI_API_KEY; para publicar, GCS_CREDENTIALS_JSON ou GCS_CREDENTIALS_PATH).
 
 Uso:
-    python atualizar_indice.py            # tudo
-    python atualizar_indice.py --sem-llm  # só caches de atas e Selic
+    python atualizar_indice.py                 # coleta + régua única + índice local (ensaio)
+    python atualizar_indice.py --sem-llm       # sem chamar LLM; monta o índice com o que há
+    python atualizar_indice.py --publicar      # idem e sobe ao bucket, se a trava liberar
+    python atualizar_indice.py --publicar --forcar   # troca de régua/modelo (repontuação completa)
+    python atualizar_indice.py --legado        # também escora a régua antiga do paper
+    python atualizar_indice.py --importar-taylor SCORES.json [ATAS.json]
 """
 
+import argparse
 import json
 import os
 import re
@@ -39,6 +51,9 @@ except ImportError:
     pass
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "src"))
+
+from scoring import regua3d  # noqa: E402
 
 BCB_LISTA   = "https://www.bcb.gov.br/api/servico/sitebcb/copom/atas"
 BCB_DETALHE = "https://www.bcb.gov.br/api/servico/sitebcb/copom/atas_detalhes"
@@ -176,10 +191,10 @@ def escorar_novas(atas: dict, pendentes_por_cache: dict[str, list[int]]) -> None
     prompt = PromptTemplate.from_template(template)
 
     gemini = prompt | ChatGoogleGenerativeAI(
-        model="gemini-flash-lite-latest", temperature=0, max_retries=2
+        model=regua3d.MODELOS_FIXOS["gemini"], temperature=0, max_retries=2
     ).with_structured_output(TomAta, method="json_schema")
 
-    claude_llm = ChatAnthropic(model="claude-haiku-4-5", temperature=0,
+    claude_llm = ChatAnthropic(model=regua3d.MODELOS_FIXOS["claude"], temperature=0,
                                max_tokens=300, max_retries=6, timeout=60.0
                                ).with_structured_output(TomAta)
 
@@ -189,7 +204,7 @@ def escorar_novas(atas: dict, pendentes_por_cache: dict[str, list[int]]) -> None
         return claude_llm.invoke([SystemMessage(content=system_blocks),
                                   HumanMessage(content=f"TRECHO DA ATA:\n{documento}")])
 
-    openai_chain = prompt | ChatOpenAI(model="gpt-4.1-mini", temperature=0,
+    openai_chain = prompt | ChatOpenAI(model=regua3d.MODELOS_FIXOS["openai"], temperature=0,
                                        max_retries=3, timeout=45.0
                                        ).with_structured_output(TomAta)
 
@@ -228,32 +243,59 @@ def escorar_novas(atas: dict, pendentes_por_cache: dict[str, list[int]]) -> None
             print(f"[{nome}] cache atualizado: +{len(linhas)}, total {len(df)}.")
 
 
-def main() -> None:
-    atas, _ = atualizar_atas()
-    atualizar_selic()
-
+def escoragem_legada(atas: dict, sem_llm: bool) -> None:
+    """Régua antiga do paper v1.1 (nota única, texto cortado). Só com --legado."""
     pendentes = {}
     for nome in ["gemini", "claude", "openai"]:
         df = pd.read_csv(ROOT / f"scores_{nome}_cache.csv")
         feitas = set(df["nro_reuniao"].astype(int))
         pendentes[nome] = sorted(int(n) for n in atas if int(n) not in feitas)
     todas_pendentes = sorted(set().union(*pendentes.values()))
-
-    if "--sem-llm" in sys.argv:
-        print(f"Pendentes de escoragem (não executado, --sem-llm): {todas_pendentes}")
+    if sem_llm or not todas_pendentes:
+        print(f"[legado] pendentes (não escorado): {todas_pendentes}")
         return
-    if not todas_pendentes:
-        print("Nenhuma ata pendente de escoragem.")
-        return
-
     faltam = [k for k in ("GOOGLE_API_KEY", "ANTHROPIC_API_KEY", "OPENAI_API_KEY")
               if not os.getenv(k)]
     if faltam:
-        sys.exit(f"Chaves ausentes: {', '.join(faltam)} — defina no ambiente ou "
-                 f"num .env nesta pasta. Pendentes: {todas_pendentes}")
-
+        print(f"[legado] chaves ausentes: {', '.join(faltam)}. Pendentes: {todas_pendentes}")
+        return
     escorar_novas(atas, pendentes)
 
 
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--sem-llm", action="store_true", help="não chama LLM")
+    ap.add_argument("--publicar", action="store_true",
+                    help="sobe o índice ao bucket se a trava liberar")
+    ap.add_argument("--forcar", action="store_true",
+                    help="libera troca de régua/modelo e notas alteradas (nunca reunião sumida)")
+    ap.add_argument("--legado", action="store_true", help="também escora a régua antiga")
+    ap.add_argument("--importar-taylor", nargs="+", metavar="ARQ",
+                    help="scores_prospectivos_full.json [atas_full_cache.json] do taylor-sentimento")
+    args = ap.parse_args()
+
+    if args.importar_taylor:
+        scores = Path(args.importar_taylor[0])
+        atas_t = Path(args.importar_taylor[1]) if len(args.importar_taylor) > 1 else None
+        n_s, n_a = regua3d.importar_taylor(scores, atas_t)
+        print(f"Importado do taylor-sentimento: {n_s} notas, {n_a} atas integrais.")
+
+    atas, _ = atualizar_atas()
+    atualizar_selic()
+    integrais = regua3d.atualizar_atas_integrais([int(n) for n in atas])
+
+    alvo = regua3d.pendentes(integrais, regua3d.carregar_scores())
+    resumo = {p: len(v) for p, v in alvo.items()}
+    print(f"[3d] pendentes por provedor (modelo fixo): {resumo}")
+    if not args.sem_llm:
+        regua3d.escorar(integrais, alvo)
+    if args.legado:
+        escoragem_legada(atas, args.sem_llm)
+
+    from publica import indice_publico
+    return indice_publico.executar(enviar=args.publicar, forcar=args.forcar)
+
+
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
