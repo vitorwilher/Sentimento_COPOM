@@ -62,6 +62,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 232,
+  "data": "2020-08-05",
+  "tom_retrospectivo": -1.5,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 0.0,
+  "confianca": 0.85,
+  "evidencias": [
+   {
+    "paragraph_id": "P01",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto descreve a pandemia provocando a maior retração econômica global desde a Grande Depressão, apontando um ambiente desafiador."
+   },
+   {
+    "paragraph_id": "P03",
+    "dimensao": "retrospectiva",
+    "justificativa": "Indica que diversas medidas de inflação subjacente permanecem abaixo dos níveis compatíveis com o cumprimento da meta, tom desinflacionário."
+   },
+   {
+    "paragraph_id": "P08",
+    "dimensao": "riscos",
+    "justificativa": "O Copom avalia que o cenário básico envolve fatores de risco em ambas as direções, mantendo o balanço de riscos neutro."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:19:10+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -148,6 +179,32 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 233,
+  "data": "2020-09-16",
+  "tom_retrospectivo": -1.0,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.85,
+  "evidencias": [
+   {
+    "paragraph_id": "P03",
+    "dimensao": "retrospectiva",
+    "justificativa": "Indica que diversas medidas de inflacao subjacente permanecem abaixo dos niveis compatíveis com a meta, sinalizando tom desinflacionario passado."
+   },
+   {
+    "paragraph_id": "P10",
+    "dimensao": "riscos",
+    "justificativa": "Aponta que riscos fiscais e programas de estímulo podem adicionar pressao sobre a inflação, gerando uma assimetria altista no balanço de riscos."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:19:12+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -238,6 +295,32 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 234,
+  "data": "2020-10-28",
+  "tom_retrospectivo": -1.0,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.85,
+  "evidencias": [
+   {
+    "paragraph_id": "P05",
+    "dimensao": "retrospectiva",
+    "justificativa": "O Comitê aponta que as últimas leituras de inflação vieram acima do esperado devido a choques temporários de oferta nos preços de alimentos e bens industriais, mantendo um tom de cautela sobre os dados passados."
+   },
+   {
+    "paragraph_id": "P10",
+    "dimensao": "riscos",
+    "justificativa": "O texto aponta explicitamente que o risco fiscal elevado cria uma assimetria altista no balanço de riscos, com trajetórias para a inflação acima do projetado."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:19:14+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -314,6 +397,32 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 235,
+  "data": "2020-12-09",
+  "tom_retrospectivo": 0.5,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.85,
+  "evidencias": [
+   {
+    "paragraph_id": "P05",
+    "dimensao": "retrospectiva",
+    "justificativa": "As últimas leituras de inflação foram acima do esperado, embora o Comitê mantenha o diagnóstico de que os choques atuais são temporários."
+   },
+   {
+    "paragraph_id": "P10",
+    "dimensao": "riscos",
+    "justificativa": "O risco fiscal elevado segue criando uma assimetria altista no balanço de riscos para a inflação."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:19:16+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -409,6 +518,32 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 236,
+  "data": "2021-01-20",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.8,
+  "evidencias": [
+   {
+    "paragraph_id": "P03",
+    "dimensao": "retrospectiva",
+    "justificativa": "Indica que as medidas de inflação subjacente apresentam-se em níveis acima do intervalo compatível com o cumprimento da meta."
+   },
+   {
+    "paragraph_id": "P09",
+    "dimensao": "riscos",
+    "justificativa": "Aponta que o risco fiscal elevado segue criando uma assimetria altista no balanço de riscos para a inflação."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:19:18+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -500,6 +635,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 237,
+  "data": "2021-03-17",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P03",
+    "dimensao": "retrospectiva",
+    "justificativa": "Indica que as medidas de inflação subjacente apresentam-se em níveis acima do intervalo compatível com o cumprimento da meta."
+   },
+   {
+    "paragraph_id": "P05",
+    "dimensao": "retrospectiva",
+    "justificativa": "Aponta que a pressão inflacionária de curto prazo revelou-se mais forte e persistente que o esperado."
+   },
+   {
+    "paragraph_id": "P09",
+    "dimensao": "riscos",
+    "justificativa": "Afirma explicitamente que o risco fiscal elevado segue criando uma assimetria altista no balanço de riscos para a inflação."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:19:21+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -595,6 +761,32 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 238,
+  "data": "2021-05-05",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P03",
+    "dimensao": "retrospectiva",
+    "justificativa": "As medidas de inflacao subjacente encontram-se no topo do intervalo compativel com a meta, indicando pressao de precos ja observada."
+   },
+   {
+    "paragraph_id": "P09",
+    "dimensao": "riscos",
+    "justificativa": "O risco fiscal elevado cria uma assimetria altista no balanco de riscos para a inflacao no horizonte relevante."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:19:25+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -688,6 +880,32 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 239,
+  "data": "2021-06-16",
+  "tom_retrospectivo": 2.0,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.85,
+  "evidencias": [
+   {
+    "paragraph_id": "P05",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto diagnostica que a persistência da pressão inflacionária foi maior que o esperado, impulsionada por bens industriais, choques de oferta e cenário hídrico."
+   },
+   {
+    "paragraph_id": "P09",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê aponta explicitamente que o risco fiscal elevado cria uma assimetria altista no balanço de riscos para a inflação."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:19:38+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -774,6 +992,32 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 240,
+  "data": "2021-08-04",
+  "tom_retrospectivo": 2.0,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P05",
+    "dimensao": "retrospectiva",
+    "justificativa": "O parágrafo detalha a persistência da inflação ao consumidor, apontando surpresas inflacionárias e pressões correntes sobre núcleos, serviços e bens industriais."
+   },
+   {
+    "paragraph_id": "P09",
+    "dimensao": "riscos",
+    "justificativa": "O texto aponta explicitamente que o risco fiscal elevado cria uma assimetria altista no balanço de riscos para a inflação."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:19:40+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -864,6 +1108,32 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 241,
+  "data": "2021-09-22",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P05",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta que a inflação ao consumidor segue elevada, com pressões persistentes em bens industriais, serviços, alimentos, combustíveis e energia elétrica."
+   },
+   {
+    "paragraph_id": "P09",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê aponta que o risco fiscal elevado segue criando uma assimetria altista no balanço de riscos para a inflação."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:19:44+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -945,6 +1215,32 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 242,
+  "data": "2021-10-27",
+  "tom_retrospectivo": 2.0,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P04",
+    "dimensao": "retrospectiva",
+    "justificativa": "O parágrafo aponta que a inflação ao consumidor segue elevada, mais persistente que o antecipado, com alta disseminada e preços de commodities e real depreciado pressionando o diagnóstico corrente."
+   },
+   {
+    "paragraph_id": "P10",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê avalia expressamente que recentes questionamentos sobre o arcabouço fiscal elevaram o risco de desancoragem das expectativas, aumentando a assimetria altista no balanço de riscos."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:19:46+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -1030,6 +1326,32 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 243,
+  "data": "2021-12-08",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P04",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta que a inflação ao consumidor segue elevada, com alta disseminada e persistência maior que a antecipada, evidenciando pressões inflacionárias recentes."
+   },
+   {
+    "paragraph_id": "P10",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê avalia expressamente que questionamentos sobre o arcabouço fiscal mantêm a assimetria altista no balanço de riscos, elevando a probabilidade de inflação acima do projetado."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:19:51+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -1111,6 +1433,32 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 244,
+  "data": "2022-02-02",
+  "tom_retrospectivo": 2.0,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P04",
+    "dimensao": "retrospectiva",
+    "justificativa": "A inflação ao consumidor segue elevada, com alta disseminada e persistente, e leituras recentes acima do esperado."
+   },
+   {
+    "paragraph_id": "P11",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê avalia que a incerteza fiscal mantém elevado o risco de desancoragem das expectativas e a assimetria altista no balanço de riscos."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:19:54+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -1199,6 +1547,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 245,
+  "data": "2022-03-16",
+  "tom_retrospectivo": 2.0,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P01",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta que o ambiente externo se deteriorou com o conflito entre Rússia e Ucrânia, gerando aperto nas condições financeiras e choque de oferta nas commodities."
+   },
+   {
+    "paragraph_id": "P05",
+    "dimensao": "retrospectiva",
+    "justificativa": "Descreve que a inflação ao consumidor segue elevada, com alta disseminada e persistência superior à antecipada em bens industriais e serviços."
+   },
+   {
+    "paragraph_id": "P12",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê afirma explicitamente que segue considerando uma assimetria altista no balanço de riscos devido às incertezas fiscais e risco de desancoragem."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:19:56+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -1294,6 +1673,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 246,
+  "data": "2022-05-04",
+  "tom_retrospectivo": 2.0,
+  "orientacao_prospectiva": 1.0,
+  "balanco_riscos_inflacao": 0.5,
+  "confianca": 0.8,
+  "evidencias": [
+   {
+    "paragraph_id": "P04",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta que a inflacao ao consumidor segue elevada, com alta disseminada e se mostrando mais persistente do que o antecipado, com leituras acima do esperado."
+   },
+   {
+    "paragraph_id": "P09",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê enfatiza que o nivel de aperto monetario apropriado e tambem condicional ao arcabouco fiscal vigente e que alteracoes podem elevar a taxa de juros neutra."
+   },
+   {
+    "paragraph_id": "P11",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê ressalta que permanecem fatores de risco em ambas as direcoes, destacando pressões globais e incerteza fiscal na alta, e reversão de commodities e desaceleração na baixa."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:19:59+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -1382,6 +1792,32 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 247,
+  "data": "2022-06-15",
+  "tom_retrospectivo": 2.5,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.8,
+  "evidencias": [
+   {
+    "paragraph_id": "P05",
+    "dimensao": "retrospectiva",
+    "justificativa": "O parágrafo aponta que a inflação ao consumidor segue elevada, com alta disseminada e persistência superior à antecipada, além de leituras recentes acima do esperado."
+   },
+   {
+    "paragraph_id": "P12",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê detalha riscos de alta como persistência das pressões globais e incertezas fiscais, superando os riscos de baixa listados, caracterizando assimetria altista."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:23:42+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -1468,6 +1904,32 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 248,
+  "data": "2022-08-03",
+  "tom_retrospectivo": 2.0,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P06",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta que a inflação ao consumidor segue elevada, com alta disseminada e se mostrando mais persistente do que o antecipado no passado."
+   },
+   {
+    "paragraph_id": "P12",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê ressalta a presença de riscos em ambas as direções, com destaque para riscos de alta associados a pressões globais persistentes e incertezas fiscais."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:20:06+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -1563,6 +2025,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 249,
+  "data": "2022-09-21",
+  "tom_retrospectivo": 2.0,
+  "orientacao_prospectiva": 1.0,
+  "balanco_riscos_inflacao": 1.5,
+  "confianca": 0.8,
+  "evidencias": [
+   {
+    "paragraph_id": "P05",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto diagnostica que a inflação segue elevada e os componentes sensíveis ao ciclo econômico continuam acima do intervalo compatível com a meta."
+   },
+   {
+    "paragraph_id": "P11",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê indica que a manutenção da taxa de juros por um período suficientemente prolongado poderá ser necessária para assegurar a convergência da inflação."
+   },
+   {
+    "paragraph_id": "P14",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê aponta riscos de alta como a persistência da inflação global, incertezas fiscais e hiato mais estreito, indicando assimetria para cima."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:20:13+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -1649,6 +2142,32 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 250,
+  "data": "2022-10-26",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 1.5,
+  "confianca": 0.8,
+  "evidencias": [
+   {
+    "paragraph_id": "P05",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta que a inflação ao consumidor continua elevada e os componentes mais sensíveis ao ciclo econômico mantêm-se acima do intervalo compatível com a meta."
+   },
+   {
+    "paragraph_id": "P12",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê destaca riscos de alta relevantes, como maior persistência da inflação global, incertezas sobre o arcabouço fiscal e hiato do produto mais estreito."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:20:14+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -1739,6 +2258,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 251,
+  "data": "2022-12-07",
+  "tom_retrospectivo": 1.0,
+  "orientacao_prospectiva": 0.5,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.8,
+  "evidencias": [
+   {
+    "paragraph_id": "P05",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto diagnostica que a inflação ao consumidor continua elevada, com componentes mais sensíveis ao ciclo econômico e à política monetária acima do intervalo compatível com a meta."
+   },
+   {
+    "paragraph_id": "P08",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê avalia que as taxas de juros ao final do ciclo de aperto devem ser mantidas por um período suficientemente longo em patamares contracionistas."
+   },
+   {
+    "paragraph_id": "P14",
+    "dimensao": "riscos",
+    "justificativa": "O balanço de riscos aponta fatores de alta para a inflação, destacando incertezas sobre o arcabouço fiscal, estímulos fiscais e hiato do produto mais estreito."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:20:19+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -1825,6 +2375,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 252,
+  "data": "2023-02-01",
+  "tom_retrospectivo": 1.0,
+  "orientacao_prospectiva": 1.5,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P02",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto diagnostica que o ambiente inflacionario segue desafiador, com pressões inflacionárias persistentes no setor de serviços devido à baixa ociosidade do mercado de trabalho."
+   },
+   {
+    "paragraph_id": "P13",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê indica claramente que, diante da desancoragem, é necessário se manter atento e atuar para reancorar as expectativas, sinalizando firmeza na condução da política monetária."
+   },
+   {
+    "paragraph_id": "P17",
+    "dimensao": "riscos",
+    "justificativa": "O balanço de riscos aponta assimetria para cima, destacando persistência de pressões globais, incertezas fiscais que sustentam a demanda e hiato do produto mais estreito."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:20:21+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -1920,6 +2501,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 253,
+  "data": "2023-03-22",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 1.0,
+  "balanco_riscos_inflacao": 1.5,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P15",
+    "dimensao": "retrospectiva",
+    "justificativa": "O Comitê avalia o estágio atual da desinflação, apontando núcleos ainda elevados e dinâmicas de demanda que exigem serenidade e paciência."
+   },
+   {
+    "paragraph_id": "P20",
+    "dimensao": "prospectiva",
+    "justificativa": "O Copom reafirma explicitamente que conduzirá a política monetária necessária para o cumprimento das metas, frente às expectativas desancoradas."
+   },
+   {
+    "paragraph_id": "P19",
+    "dimensao": "riscos",
+    "justificativa": "O texto enumera riscos de alta relevantes, como a desancoragem de expectativas de longo prazo e a incerteza fiscal, mantendo o balanço assimétrico."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:20:30+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -2011,6 +2623,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 254,
+  "data": "2023-05-03",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 0.5,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.85,
+  "evidencias": [
+   {
+    "paragraph_id": "P04",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta que a inflação ao consumidor continua elevada e os componentes mais sensíveis à política monetária permanecem acima do intervalo compatível com a meta."
+   },
+   {
+    "paragraph_id": "P17",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê reafirma que conduzirá a política monetária necessária para o cumprimento das metas, indicando firmeza diante de expectativas desancoradas."
+   },
+   {
+    "paragraph_id": "P16",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê destaca riscos de alta relevantes, como a persistência de pressões inflacionárias globais e a desancoragem das expectativas de inflação de longo prazo."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:20:32+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -2106,6 +2749,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 255,
+  "data": "2023-06-21",
+  "tom_retrospectivo": 0.5,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 0.5,
+  "confianca": 0.8,
+  "evidencias": [
+   {
+    "paragraph_id": "P03",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta que o PIB do primeiro trimestre surpreendeu positivamente, com resiliência no mercado de trabalho, indicando o diagnóstico de fatos passados da atividade econômica."
+   },
+   {
+    "paragraph_id": "P10",
+    "dimensao": "retrospectiva",
+    "justificativa": "O Comitê descreve o estágio atual e passado da desinflação, ressaltando que o segundo estágio apresenta menor velocidade de queda nos núcleos de inflação."
+   },
+   {
+    "paragraph_id": "P15",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê elenca riscos em ambas as direções, destacando fatores de alta como persistência inflacionária global e incertezas sobre o arcabouço fiscal e as expectativas de inflação."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:20:34+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -2197,6 +2871,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 256,
+  "data": "2023-08-02",
+  "tom_retrospectivo": 0.5,
+  "orientacao_prospectiva": 0.5,
+  "balanco_riscos_inflacao": 0.5,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P08",
+    "dimensao": "retrospectiva",
+    "justificativa": "O Comitê avalia que o movimento do primeiro estágio da desinflação se mostrou mais profundo do que o esperado, sustentado pela dinâmica benigna de alimentos e industriais."
+   },
+   {
+    "paragraph_id": "P08",
+    "dimensao": "prospectiva",
+    "justificativa": "O texto conclui pela necessidade de manter uma política monetária contracionista e cautelosa para reforçar o processo desinflacionário adiante."
+   },
+   {
+    "paragraph_id": "P13",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê aponta fatores de risco em ambas as direções, destacando na alta a persistência global e hiato apertado, e na baixa uma desaceleração global mais acentuada."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:20:38+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -2292,6 +2997,32 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 257,
+  "data": "2023-09-20",
+  "tom_retrospectivo": 0.5,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.8,
+  "evidencias": [
+   {
+    "paragraph_id": "P17",
+    "dimensao": "retrospectiva",
+    "justificativa": "O Comitê julgou que há uma evolução benigna do cenário corrente de inflação, com desaceleração nos preços de serviços e subsetores."
+   },
+   {
+    "paragraph_id": "P19",
+    "dimensao": "riscos",
+    "justificativa": "O texto aponta riscos de alta como maior persistência de pressões globais e hiato do produto mais apertado, indicando assimetria para cima."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:20:47+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -2383,6 +3114,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 258,
+  "data": "2023-11-01",
+  "tom_retrospectivo": 0.5,
+  "orientacao_prospectiva": 1.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.8,
+  "evidencias": [
+   {
+    "paragraph_id": "P04",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta que a inflação ao consumidor segue a trajetória esperada de desinflação com composição benigna, indicando fatos já observados."
+   },
+   {
+    "paragraph_id": "P15",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê conclui unanimemente pela necessidade de uma política monetária contracionista e cautelosa para reforçar a dinâmica desinflacionária à frente."
+   },
+   {
+    "paragraph_id": "P17",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê detalha riscos de alta, como persistência de pressões globais e resiliência na inflação de serviços, além de citar conjuntura mais incerta que o usual."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:20:49+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -2478,6 +3240,32 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 259,
+  "data": "2023-12-13",
+  "tom_retrospectivo": 1.0,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.6,
+  "evidencias": [
+   {
+    "paragraph_id": "P04",
+    "dimensao": "retrospectiva",
+    "justificativa": "O parágrafo aponta que a inflação ao consumidor segue a trajetória esperada de desinflação com composição benigna, diagnosticando fatos econômicos já observados."
+   },
+   {
+    "paragraph_id": "P12",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê conclui pela necessidade de manter uma política monetária contracionista e cautelosa para reforçar a dinâmica desinflacionária diante dos riscos."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:20:51+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -2569,6 +3357,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 260,
+  "data": "2024-01-31",
+  "tom_retrospectivo": 0.5,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.8,
+  "evidencias": [
+   {
+    "paragraph_id": "P04",
+    "dimensao": "retrospectiva",
+    "justificativa": "A inflação ao consumidor segue a trajetória esperada de desinflação, indicando um diagnóstico benigno recente."
+   },
+   {
+    "paragraph_id": "P12",
+    "dimensao": "retrospectiva",
+    "justificativa": "O Comitê julgou que a dinâmica desinflacionária não divergiu significativamente do esperado, embora cite riscos pontuais em serviços."
+   },
+   {
+    "paragraph_id": "P14",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê aponta riscos de alta como maior persistência inflacionária global e resiliência em serviços, elevando a assimetria para cima."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:20:53+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -2664,6 +3483,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 261,
+  "data": "2024-03-20",
+  "tom_retrospectivo": 1.0,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P03",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta dados recentes indicando que a atividade econômica segue consistente com o cenário de desaceleração, mas com mercado de trabalho aquecido e aceleração nos rendimentos reais."
+   },
+   {
+    "paragraph_id": "P14",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê avalia que o cenário de inflação se mostra mais incerto, destacando dúvidas sobre a velocidade da desinflação prospectiva em virtude de pressões na inflação de serviços e mercado de trabalho."
+   },
+   {
+    "paragraph_id": "P16",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê ressalta a presença de fatores de risco em ambas as direções, com destaque para riscos de alta associados à persistência inflacionária global e resiliência na inflação de serviços."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:20:56+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -2755,6 +3605,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 262,
+  "data": "2024-05-08",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 2.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P03",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta retrospectivamente que os indicadores de atividade econômica e do mercado de trabalho apresentaram maior dinamismo do que o esperado."
+   },
+   {
+    "paragraph_id": "P13",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê conclui unanimemente pela necessidade de uma política monetária mais contracionista e mais cautelosa à frente para reforçar a desinflação."
+   },
+   {
+    "paragraph_id": "P14",
+    "dimensao": "riscos",
+    "justificativa": "Membros do Comitê observam mérito em um balanço de riscos assimétrico para cima devido à resiliência da atividade e à pujança do mercado de trabalho."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:01+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -2850,6 +3731,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 263,
+  "data": "2024-06-19",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 2.0,
+  "balanco_riscos_inflacao": 0.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P08",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta dados de atividade econômica surpreendentes com maior crescimento e resiliência, corroborando um mercado de trabalho apertado e hiato em torno da neutralidade."
+   },
+   {
+    "paragraph_id": "P14",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê conclui unanimemente pela necessidade de uma política monetária mais contracionista e mais cautelosa para reforçar a dinâmica desinflacionária diante de um cenário mais desafiador."
+   },
+   {
+    "paragraph_id": "P15",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê avalia a existência de riscos em ambas as direções e decide majoritariamente por manter o balanço de riscos simétrico nessa reunião."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:03+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -2941,6 +3853,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 264,
+  "data": "2024-07-31",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 1.0,
+  "balanco_riscos_inflacao": 1.5,
+  "confianca": 0.85,
+  "evidencias": [
+   {
+    "paragraph_id": "P12",
+    "dimensao": "retrospectiva",
+    "justificativa": "Os dados de atividade econômica e mercado de trabalho seguem com maior dinamismo do que o esperado, apontando para um mercado de trabalho apertado e hiato próximo à neutralidade."
+   },
+   {
+    "paragraph_id": "P19",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê concluiu unanimemente pela necessidade de uma política monetária ainda mais cautelosa diante do cenário prospectivo de inflação mais desafiador."
+   },
+   {
+    "paragraph_id": "P20",
+    "dimensao": "riscos",
+    "justificativa": "Membros concordaram que há mais riscos para cima na inflação, enfatizando a assimetria do balanço de riscos com desancoragem de expectativas e hiato apertado."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:05+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -3036,6 +3979,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 265,
+  "data": "2024-09-18",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.8,
+  "evidencias": [
+   {
+    "paragraph_id": "P10",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta que a atividade econômica e o mercado de trabalho domésticos apresentaram maior dinamismo do que o esperado, avaliando o hiato no campo positivo."
+   },
+   {
+    "paragraph_id": "P16",
+    "dimensao": "retrospectiva",
+    "justificativa": "Constata-se uma interrupção no processo desinflacionário e deterioração na composição da inflação recente."
+   },
+   {
+    "paragraph_id": "P18",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê avalia expressamente que há uma assimetria altista em seu balanço de riscos para os cenários prospectivos de inflação."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:09+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -3127,6 +4101,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 266,
+  "data": "2024-11-06",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 1.0,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.85,
+  "evidencias": [
+   {
+    "paragraph_id": "P15",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê afirma que continuará tomando decisões que salvaguardem a credibilidade e menciona que uma deterioração adicional das expectativas pode levar a um prolongamento do ciclo de aperto de política monetária."
+   },
+   {
+    "paragraph_id": "P16",
+    "dimensao": "retrospectiva",
+    "justificativa": "Descreve que a inflação cheia e os núcleos se situam acima da meta, com interrupção no processo desinflacionário e desancoragem das expectativas."
+   },
+   {
+    "paragraph_id": "P17",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê avalia expressamente que há uma assimetria altista em seu balanço de riscos para os cenários prospectivos para a inflação."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:16+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -3222,6 +4227,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 267,
+  "data": "2024-12-11",
+  "tom_retrospectivo": 2.5,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.8,
+  "evidencias": [
+   {
+    "paragraph_id": "P12",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto detalha a deterioração recente do cenário inflacionário de curto prazo, destacando o aumento nos preços de alimentos, pressões cambiais sobre bens industrializados, alta na inflação de serviços e desancoragem das expectativas."
+   },
+   {
+    "paragraph_id": "P18",
+    "dimensao": "retrospectiva",
+    "justificativa": "O Comitê avalia a materialização de riscos altistas já observados, afirmando que o cenário tornou-se menos incerto e mais adverso em relação à reunião anterior."
+   },
+   {
+    "paragraph_id": "P19",
+    "dimensao": "riscos",
+    "justificativa": "Identifica claramente uma assimetria altista no balanço de riscos para os cenários prospectivos, com destaque para a desancoragem prolongada das expectativas, resiliência de serviços e efeitos de políticas sobre o câmbio."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:19+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -3313,6 +4349,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 268,
+  "data": "2025-01-29",
+  "tom_retrospectivo": 2.2,
+  "orientacao_prospectiva": 0.0,
+  "balanco_riscos_inflacao": 2.5,
+  "confianca": 0.85,
+  "evidencias": [
+   {
+    "paragraph_id": "P06",
+    "dimensao": "retrospectiva",
+    "justificativa": "O Comitê aponta que, ao longo dos últimos trimestres, a atividade econômica e o consumo das famílias surpreenderam positivamente e mantiveram forte dinamismo, com mercado de trabalho aquecido."
+   },
+   {
+    "paragraph_id": "P10",
+    "dimensao": "retrospectiva",
+    "justificativa": "Constata-se que as expectativas de inflação se elevaram de forma significativa, indicando desancoragem adicional e tornando o cenário mais adverso."
+   },
+   {
+    "paragraph_id": "P16",
+    "dimensao": "riscos",
+    "justificativa": "O balanço de riscos permanece claramente assimétrico, indicando maior probabilidade de uma inflação mais elevada do que aquela contemplada no cenário-base."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:24+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -3408,6 +4475,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 269,
+  "data": "2025-03-19",
+  "tom_retrospectivo": 2.5,
+  "orientacao_prospectiva": 2.0,
+  "balanco_riscos_inflacao": 2.5,
+  "confianca": 0.95,
+  "evidencias": [
+   {
+    "paragraph_id": "P04",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta que a inflação cheia e as medidas subjacentes mantiveram-se acima da meta e apresentaram nova elevação, além de destacar a alta relevante nas expectativas de inflação da pesquisa Focus."
+   },
+   {
+    "paragraph_id": "P10",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê afirma explicitamente que o cenário de desancoragem exige uma restrição monetária maior e por mais tempo do que outrora seria apropriado, indicando claramente uma postura hawkish à frente."
+   },
+   {
+    "paragraph_id": "P16",
+    "dimensao": "riscos",
+    "justificativa": "O balanço de riscos é explicitamente classificado como assimétrico, indicando maior probabilidade de inflação mais elevada devido a fatores como desancoragem prolongada e resiliência de serviços."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:29+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -3499,6 +4597,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 270,
+  "data": "2025-05-07",
+  "tom_retrospectivo": 2.0,
+  "orientacao_prospectiva": 2.5,
+  "balanco_riscos_inflacao": 0.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P05",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta que a inflação cheia e as medidas subjacentes mantiveram-se acima da meta e que as expectativas do Focus permanecem elevadas em 5,5% e 4,5%."
+   },
+   {
+    "paragraph_id": "P13",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê conclui explicitamente que, em ambiente de expectativas desancoradas, exige-se uma restrição monetária maior e por mais tempo."
+   },
+   {
+    "paragraph_id": "P17",
+    "dimensao": "riscos",
+    "justificativa": "O balanço de riscos foi avaliado como tendo riscos tanto de alta quanto de baixa, sendo discutido se estaria menos assimétrico ou neutro."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:36+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -3594,6 +4723,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 271,
+  "data": "2025-06-18",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 2.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P04",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta que a inflação cheia e as medidas subjacentes mantiveram-se acima da meta e as expectativas da pesquisa Focus continuam elevadas."
+   },
+   {
+    "paragraph_id": "P12",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê conclui explicitamente que, em um ambiente de expectativas desancoradas, exige-se uma restrição monetária maior e por mais tempo."
+   },
+   {
+    "paragraph_id": "P16",
+    "dimensao": "riscos",
+    "justificativa": "O balanço de riscos aponta riscos mais elevados que o usual, com destaque para fatores de alta como desancoragem de expectativas e resiliência na inflação de serviços."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:38+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -3685,6 +4845,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 272,
+  "data": "2025-07-30",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 2.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P15",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê indica explicitamente que a desancoragem das expectativas exige uma restrição monetária maior e por mais tempo, o que configura forward guidance contracionista."
+   },
+   {
+    "paragraph_id": "P19",
+    "dimensao": "riscos",
+    "justificativa": "O balanço de riscos aponta incertezas elevadas, com riscos de alta associados à persistência da inflação de serviços, desancoragem e pressões cambiais."
+   },
+   {
+    "paragraph_id": "P20",
+    "dimensao": "prospectiva",
+    "justificativa": "O texto prescreve a manutenção de uma política monetária em patamar significativamente contracionista por período bastante prolongado para assegurar a convergência da inflação."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:43+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -3780,6 +4971,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 273,
+  "data": "2025-09-17",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 2.0,
+  "balanco_riscos_inflacao": 0.5,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P10",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê indica explicitamente que o ambiente de expectativas desancoradas exige uma restrição monetária maior e por mais tempo do que outrora seria apropriado, configurando um claro direcionamento prospectivo contracionista."
+   },
+   {
+    "paragraph_id": "P11",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto diagnostica fatos recentes, apontando que os núcleos de inflação têm se mantido acima da meta por meses, corroborando a interpretação de inflação pressionada pela demanda."
+   },
+   {
+    "paragraph_id": "P14",
+    "dimensao": "riscos",
+    "justificativa": "O balanço de riscos avalia o cenário de maior incerteza com riscos elevados tanto de alta quanto de baixa, destacando pressões como desancoragem de expectativas e resiliência na inflação de serviços."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:45+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -3871,6 +5093,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 274,
+  "data": "2025-11-05",
+  "tom_retrospectivo": 1.0,
+  "orientacao_prospectiva": 2.5,
+  "balanco_riscos_inflacao": 0.5,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P10",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê afirma explicitamente que, em um ambiente de expectativas desancoradas, exige-se uma restrição monetária maior e por mais tempo, configurando um claro sinal hawkish prospectivo."
+   },
+   {
+    "paragraph_id": "P15",
+    "dimensao": "prospectiva",
+    "justificativa": "O texto enfatiza que o cenário prescreve uma política monetária em patamar significativamente contracionista por período bastante prolongado para assegurar a convergência."
+   },
+   {
+    "paragraph_id": "P14",
+    "dimensao": "riscos",
+    "justificativa": "O balanço de riscos aponta que o cenário segue apresentando riscos elevados tanto de alta quanto de baixa, mantendo uma leve assimetria nos riscos inflacionários."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:47+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -3966,6 +5219,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 275,
+  "data": "2025-12-10",
+  "tom_retrospectivo": 0.5,
+  "orientacao_prospectiva": 2.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P03",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta que a inflação cheia e as medidas subjacentes apresentaram arrefecimento, mas continuaram acima da meta."
+   },
+   {
+    "paragraph_id": "P08",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê afirma explicitamente que o ambiente de expectativas desancoradas exige uma restrição monetária maior e por mais tempo."
+   },
+   {
+    "paragraph_id": "P12",
+    "dimensao": "riscos",
+    "justificativa": "O balanço de riscos aponta riscos mais elevados do que o usual, com destaque para fatores de alta como a desancoragem e resiliência de serviços."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:49+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -4057,6 +5341,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 276,
+  "data": "2026-01-28",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 2.0,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P03",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta arrecifes recentes na inflação cheia e subjacente, embora ainda permaneçam acima da meta, diagnosticando fatos já observados."
+   },
+   {
+    "paragraph_id": "P08",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê afirma explicitamente que o ambiente de expectativas desancoradas exige uma restrição monetária maior e por mais tempo, configurando orientação prospectiva contracionista."
+   },
+   {
+    "paragraph_id": "P12",
+    "dimensao": "riscos",
+    "justificativa": "O balanço de riscos aponta riscos mais elevados do que o usual para a inflação, com destaque para a persistência da desancoragem e resiliência de serviços, gerando viés altista."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:57+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -4152,6 +5467,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 277,
+  "data": "2026-03-18",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 2.5,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P09",
+    "dimensao": "prospectiva",
+    "justificativa": "O texto afirma explicitamente que a desancoragem de expectativas exige uma restrição monetária maior e por mais tempo, o que configura clara orientação prospectiva contracionista."
+   },
+   {
+    "paragraph_id": "P05",
+    "dimensao": "retrospectiva",
+    "justificativa": "O Comitê avalia fatos já ocorridos, apontando que a desaceleração do PIB no final de 2025 tornou evidentes os efeitos defasados da política monetária restritiva."
+   },
+   {
+    "paragraph_id": "P13",
+    "dimensao": "riscos",
+    "justificativa": "O balanço de riscos aponta que os riscos para a inflação se intensificaram e destaca múltiplos fatores de alta, como desancoragem prolongada e resiliência de serviços."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:21:59+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -4243,6 +5589,37 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 278,
+  "data": "2026-04-29",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 2.5,
+  "balanco_riscos_inflacao": 1.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P09",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê indica explicitamente que a desancoragem das expectativas exige uma restrição monetária maior e por mais tempo."
+   },
+   {
+    "paragraph_id": "P10",
+    "dimensao": "retrospectiva",
+    "justificativa": "Descreve o impacto dos conflitos geopolíticos e da inflação recente acima do esperado nas leituras correntes."
+   },
+   {
+    "paragraph_id": "P13",
+    "dimensao": "riscos",
+    "justificativa": "Aponta que os riscos para a inflação permanecem mais elevados e detalha riscos de alta associados a choques de oferta."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:22:05+00:00",
+  "origem": "Sentimento_COPOM"
  },
  {
   "provedor": "openai",
@@ -4338,6 +5715,37 @@
   "origem": "taylor-sentimento"
  },
  {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 279,
+  "data": "2026-06-17",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 2.5,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P09",
+    "dimensao": "prospectiva",
+    "justificativa": "O texto afirma explicitamente que o atual ambiente de expectativas desancoradas exige uma restrição monetária maior e por mais tempo, configurando orientação prospectiva eminentemente hawkish."
+   },
+   {
+    "paragraph_id": "P13",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê avalia expressamente que os riscos para a inflação permanecem mais elevados que o usual, com clara assimetria altista."
+   },
+   {
+    "paragraph_id": "P02",
+    "dimensao": "retrospectiva",
+    "justificativa": "O diagnóstico aponta aceleração da atividade econômica e da inflação cheia e subjacente, distanciando-se da meta."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:22:07+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
   "provedor": "openai",
   "modelo": "gpt-4.1-mini-2025-04-14",
   "modelo_chamado": "gpt-4.1-mini",
@@ -4367,5 +5775,284 @@
   "regua": "3dim-ab-integral-v1",
   "pontuado_em": null,
   "origem": "taylor-sentimento"
+ },
+ {
+  "provedor": "claude",
+  "modelo": "claude-haiku-4-5-20251001",
+  "modelo_chamado": "claude-haiku-4-5-20251001",
+  "nro_reuniao": 280,
+  "data": "2026-08-05",
+  "tom_retrospectivo": 1.0,
+  "orientacao_prospectiva": 2.0,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.75,
+  "evidencias": [
+   {
+    "paragraph_id": "P09",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê afirma explicitamente que 'em um ambiente de expectativas desancoradas, como é o caso do atual, exige-se uma restrição monetária maior e por mais tempo do que outrora seria apropriado'. Esta é a orientação prospectiva mais clara: aperto maior e por mais tempo."
+   },
+   {
+    "paragraph_id": "P12",
+    "dimensao": "riscos",
+    "justificativa": "Os riscos para a inflação 'permanecem mais elevados que o usual, com assimetria altista'. Destaca-se desancoragem de expectativas, resiliência de serviços, políticas econômicas inflacionárias e estímulos à demanda. Riscos de baixa são menos enfatizados, indicando balanço altista."
+   },
+   {
+    "paragraph_id": "P02",
+    "dimensao": "retrospectiva",
+    "justificativa": "Diagnóstico retrospectivo: inflação cheia desacelerou mas permanece acima do limite superior da meta; medidas subjacentes desaceleraram para ligeiramente abaixo do limite superior. Atividade econômica em moderação gradual mas resiliente, mercado de trabalho aquecido."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:22:19+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 280,
+  "data": "2026-08-05",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 2.0,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P08",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto diagnostica o comportamento recente da inflação ao consumidor e ao produtor nas divulgações passadas."
+   },
+   {
+    "paragraph_id": "P09",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê afirma explicitamente que o ambiente de expectativas desancoradas exige uma restrição monetária maior e por mais tempo à frente."
+   },
+   {
+    "paragraph_id": "P12",
+    "dimensao": "riscos",
+    "justificativa": "O Copom aponta expressamente que os riscos permanecem elevados, com clara assimetria altista para a inflação."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:22:09+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
+  "provedor": "openai",
+  "modelo": "gpt-4.1-mini-2025-04-14",
+  "modelo_chamado": "gpt-4.1-mini-2025-04-14",
+  "nro_reuniao": 280,
+  "data": "2026-08-05",
+  "tom_retrospectivo": 0.5,
+  "orientacao_prospectiva": 2.0,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P02",
+    "dimensao": "retrospectiva",
+    "justificativa": "Indica moderação gradual da atividade econômica e inflação cheia desacelerando, mas ainda acima do limite superior da meta."
+   },
+   {
+    "paragraph_id": "P09",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê afirma que, diante de expectativas desancoradas, é necessária uma restrição monetária maior e por mais tempo, indicando postura hawkish futura."
+   },
+   {
+    "paragraph_id": "P12",
+    "dimensao": "riscos",
+    "justificativa": "Riscos para inflação permanecem elevados com assimetria altista, destacando fatores que podem elevar a inflação no futuro."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:22:35+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
+  "provedor": "claude",
+  "modelo": "claude-haiku-4-5-20251001",
+  "modelo_chamado": "claude-haiku-4-5-20251001",
+  "nro_reuniao": 281,
+  "data": "2026-09-16",
+  "tom_retrospectivo": 1.0,
+  "orientacao_prospectiva": 2.0,
+  "balanco_riscos_inflacao": 1.5,
+  "confianca": 0.75,
+  "evidencias": [
+   {
+    "paragraph_id": "P10",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê afirma explicitamente que 'em um ambiente de expectativas desancoradas, como é o caso do atual, exige-se uma restrição monetária maior e por mais tempo do que outrora seria apropriado'. Esta é a orientação prospectiva mais clara: aperto maior e por mais tempo."
+   },
+   {
+    "paragraph_id": "P13",
+    "dimensao": "riscos",
+    "justificativa": "Os riscos para inflação 'permanecem mais elevados que o usual, com assimetria altista'. Destaca-se desancoragem prolongada de expectativas, resiliência de serviços, políticas com impacto inflacionário maior e estímulos à demanda acima do potencial. Riscos de baixa são menos enfatizados."
+   },
+   {
+    "paragraph_id": "P02",
+    "dimensao": "retrospectiva",
+    "justificativa": "Diagnóstico retrospectivo: 'moderação gradual da atividade econômica' e 'mercado de trabalho aquecido'; 'inflação cheia e média de medidas subjacentes desaceleraram', mas 'ainda acima da meta'. Retrato do presente/passado recente."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:22:25+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 281,
+  "data": "2026-09-16",
+  "tom_retrospectivo": 0.5,
+  "orientacao_prospectiva": 2.0,
+  "balanco_riscos_inflacao": 1.5,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P02",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto descreve dados passados indicando moderação gradual da atividade e desaceleração recente da inflação, embora ainda acima da meta."
+   },
+   {
+    "paragraph_id": "P10",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê afirma explicitamente que o atual ambiente de expectativas desancoradas exige uma restrição monetária maior e por mais tempo."
+   },
+   {
+    "paragraph_id": "P13",
+    "dimensao": "riscos",
+    "justificativa": "O documento aponta que os riscos permanecem mais elevados que o usual, com clara assimetria altista para a inflação."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:22:12+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
+  "provedor": "openai",
+  "modelo": "gpt-4.1-mini-2025-04-14",
+  "modelo_chamado": "gpt-4.1-mini-2025-04-14",
+  "nro_reuniao": 281,
+  "data": "2026-09-16",
+  "tom_retrospectivo": 0.5,
+  "orientacao_prospectiva": 2.0,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P02",
+    "dimensao": "retrospectiva",
+    "justificativa": "Indica moderação gradual da atividade econômica e desaceleração da inflação, mas ainda acima da meta."
+   },
+   {
+    "paragraph_id": "P05",
+    "dimensao": "retrospectiva",
+    "justificativa": "Confirma desaceleração da atividade econômica, importante para reequilíbrio e convergência da inflação."
+   },
+   {
+    "paragraph_id": "P09",
+    "dimensao": "retrospectiva",
+    "justificativa": "Queda recente da inflação ao consumidor, mas ainda acima da meta."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:22:38+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
+  "provedor": "claude",
+  "modelo": "claude-haiku-4-5-20251001",
+  "modelo_chamado": "claude-haiku-4-5-20251001",
+  "nro_reuniao": 282,
+  "data": "2026-11-04",
+  "tom_retrospectivo": 2.0,
+  "orientacao_prospectiva": 2.5,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.75,
+  "evidencias": [
+   {
+    "paragraph_id": "P09",
+    "dimensao": "prospectiva",
+    "justificativa": "Declaração explícita de que 'exige-se uma restrição monetária maior e por mais tempo' em ambiente de expectativas desancoradas. Este é o sinal prospectivo mais claro sobre a postura futura: aperto maior e prolongado."
+   },
+   {
+    "paragraph_id": "P02",
+    "dimensao": "retrospectiva",
+    "justificativa": "Diagnóstico de fatos observados: inflação cheia e medidas subjacentes aceleraram, situando-se acima do limite superior do intervalo de tolerância. Moderação acentuada da atividade econômica em setores cíclicos."
+   },
+   {
+    "paragraph_id": "P13",
+    "dimensao": "riscos",
+    "justificativa": "Assimetria altista explícita nos riscos de inflação. Riscos de alta incluem desancoragem prolongada, resiliência de serviços, políticas com impacto inflacionário maior e estímulos à demanda. Riscos de baixa menos enfatizados."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:22:30+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
+  "provedor": "gemini",
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_chamado": "gemini-3.5-flash-lite",
+  "nro_reuniao": 282,
+  "data": "2026-11-04",
+  "tom_retrospectivo": 2.0,
+  "orientacao_prospectiva": 2.5,
+  "balanco_riscos_inflacao": 2.0,
+  "confianca": 0.9,
+  "evidencias": [
+   {
+    "paragraph_id": "P08",
+    "dimensao": "retrospectiva",
+    "justificativa": "O texto aponta claramente que as leituras mais recentes mostraram aceleração da inflação ao consumidor e ao produtor, situando-se acima da meta."
+   },
+   {
+    "paragraph_id": "P09",
+    "dimensao": "prospectiva",
+    "justificativa": "O Comitê afirma explicitamente que o ambiente de expectativas desancoradas exige uma restrição monetária maior e por mais tempo, configurando orientação prospectiva contracionista."
+   },
+   {
+    "paragraph_id": "P13",
+    "dimensao": "riscos",
+    "justificativa": "O Comitê avalia que os riscos para a inflação permanecem mais elevados que o usual, com assimetria altista devido a fatores como desancoragem e choques."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:22:13+00:00",
+  "origem": "Sentimento_COPOM"
+ },
+ {
+  "provedor": "openai",
+  "modelo": "gpt-4.1-mini-2025-04-14",
+  "modelo_chamado": "gpt-4.1-mini-2025-04-14",
+  "nro_reuniao": 282,
+  "data": "2026-11-04",
+  "tom_retrospectivo": 1.5,
+  "orientacao_prospectiva": 2.5,
+  "balanco_riscos_inflacao": 2.5,
+  "confianca": 0.85,
+  "evidencias": [
+   {
+    "paragraph_id": "P02",
+    "dimensao": "retrospectiva",
+    "justificativa": "Indica moderação da atividade econômica e aceleração da inflação acima do limite superior da meta."
+   },
+   {
+    "paragraph_id": "P09",
+    "dimensao": "prospectiva",
+    "justificativa": "Afirma que em ambiente de expectativas desancoradas é necessária uma restrição monetária maior e por mais tempo, indicando postura futura hawkish."
+   },
+   {
+    "paragraph_id": "P13",
+    "dimensao": "riscos",
+    "justificativa": "Descreve riscos elevados para inflação com assimetria altista, destacando fatores que podem elevar a inflação e riscos de baixa menos prováveis."
+   }
+  ],
+  "regua": "3dim-ab-integral-v1",
+  "pontuado_em": "2026-12-11T19:22:41+00:00",
+  "origem": "Sentimento_COPOM"
  }
 ]
